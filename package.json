@@ -1,0 +1,21 @@
+{
+  "name": "audit_seo",
+  "version": "1.0.0",
+  "description": "OpenCode Codex plugin for GEO + SEO website audits",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "smoke": "node --input-type=module -e \"import('./index.js').then(() => console.log('ok')).catch((err) => { console.error(err); process.exit(1); })\""
+  },
+  "keywords": [
+    "opencode",
+    "codex",
+    "seo",
+    "geo",
+    "audit"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@opencode-ai/plugin": "^1.1.21"
+  }
+}
